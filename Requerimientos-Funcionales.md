@@ -1,4 +1,4 @@
-# Requerimientos del Sistema de Atención Ciudadana Digital
+# Requerimientos Funcionales
 
 ## 1. Requerimientos Funcionales
 1. **Registro de usuarios:**  
